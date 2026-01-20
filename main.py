@@ -23,6 +23,7 @@ def main():
             
         log_state()
         screen.fill("black")
+        ship.update(dt)
         ship.draw(screen)
         pygame.display.flip()
         dt = clock.tick(60) / 1000
